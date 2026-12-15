@@ -1,5 +1,5 @@
 ---
-title: "Dashboards"
+title: "Dashboards and WebGL Maps"
 subtitle: "ENVS 456 - Advanced Geovisualisation, week 10"
 author: "Elisabetta Pietrostefani"
 format: 
@@ -10,9 +10,9 @@ align-items: center;
 
 # Today
 
-- What?
-- Why?
-- How?
+- Dashboards: what? why? how?
+- From dashboards to (static) interactive maps
+- WebGL maps
 
 # Dashboards: *What?* 
 
@@ -89,7 +89,7 @@ Few (2006)
 Critical considerations
 
 - Mechanistic view of complex/human systems
-- Reductionist: Focus only on what can (and is) be measured
+- Reductionist: Focus only on what can be (and is) measured
 - Bias: What is measured? What is left out?
 
 # Map-based dashboards
@@ -142,3 +142,79 @@ Critical considerations
 - Not only display of information
 - Interactivity fits more into one screen
 - “Purpose-built GIS”
+
+# From dashboards to (static) interactive maps
+
+# Served vs static
+
+- **Served** dashboards (e.g. Panel, Dash, Streamlit, Shiny): a server runs Python/R code at every interaction
+    - Powerful, but they need to be hosted and kept running
+- **Static** interactive documents (an `.html` file): no server, everything happens in the browser
+    - All the data the map needs must be embedded in the file
+    - The file grows with the data: select rows and columns, aggregate
+- Assignment II: the exported `.html` file must work on its own
+
+# WebGL maps
+
+- WebGL: a JavaScript API for rendering graphics with the GPU, in the browser
+- Leaflet (Folium) draws each feature as an element of the page: slow beyond some thousands of features
+- WebGL renders hundreds of thousands of features at interactive speed, in 2D and 3D
+- [deck.gl](https://deck.gl): open-source framework for large-scale visual analytics (Wang, 2019)
+- [pydeck](https://deckgl.readthedocs.io): its Python bindings; maps can be exported as static `.html`
+
+# Layers
+
+- Points: `ScatterplotLayer`
+- Aggregation (computed in the browser): `HexagonLayer`, `HeatmapLayer`, `GridLayer`
+- Flows: `ArcLayer`, `LineLayer`
+- Trajectories: `PathLayer`, `TripsLayer`
+- Any geometry: `GeoJsonLayer`
+
+# 
+
+<center>
+
+<img alt="Hexagonal aggregation in 3D of the events of organised violence in the Americas (UCDP GED)" data-src="./figs/w10_hexagons.png" width="90%"/>
+
+</center>
+
+Events of organised violence in the Americas, 1989-2025 (`HexagonLayer`). Data: UCDP GED 26.1.
+
+# 
+
+<center>
+
+<img alt="Bike-sharing flows in Jersey City and Hoboken drawn as arcs" data-src="./figs/w10_arcs.png" width="90%"/>
+
+</center>
+
+Citi Bike flows in Jersey City and Hoboken, March 2024 (`ArcLayer`).
+
+# 3D: handle with care
+
+- Height is a powerful visual variable, but:
+    - Perspective: distant columns look smaller than close ones
+    - Occlusion: tall columns hide what lies behind them
+    - Extreme values flatten everything else
+- Encode the same variable with colour as well (redundancy)
+- Choose the initial view (zoom, pitch, bearing) carefully, and let users rotate the map
+- The size of the aggregation units changes the pattern (MAUP)
+
+# Few's mistakes, on a map
+
+- *Exceeding a single screen*: the initial view frames the story
+- *Inadequate context*: title, legend, tooltips, sources
+- *Inaccurate encoding of quantitative data*: 3D heights, symbol size (radius vs area)
+- *Display cluttering*: too many layers, busy basemaps
+- *Colour mis/overuse*: saturated colours on dark basemaps
+
+# Today's lab
+
+- WebGL maps with `pydeck`: points, hexagons, arcs, trajectories
+- How heavy is your map? Data and size of the `.html` file
+- Assignment II: an interactive WebGL map is one of the options for the final product
+
+# References
+
+- Few, S. (2006). *Information Dashboard Design: The Effective Visual Communication of Data*. O'Reilly.
+- Wang, Y. (2019). Deck.gl: Large-scale Web-based Visual Analytics Made Easy. *arXiv:1910.08865*. https://arxiv.org/abs/1910.08865

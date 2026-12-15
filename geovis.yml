@@ -1,72 +1,50 @@
+# Environment for ENVS456 - Advanced Geovisualisation
+# conda only provides Python: all the packages are installed with pip.
+# Versions tested on Windows in December 2026. Do not use `conda install` in this environment.
 name: geovis
 channels:
   - conda-forge
   - nodefaults
 dependencies:
-  - python=3.11
+  - python=3.12
   - pip
-
-  # Jupyter
-  - jupyterlab
-  - notebook
-  - ipykernel
-  - ipywidgets
-  - jupyterlab_widgets
-
-  # Core scientific stack
-  - numpy
-  - pandas
-  - scipy
-  - scikit-learn
-  - matplotlib
-  - seaborn
-  - plotly
-
-  # Geo stack
-  - geopandas
-  - shapely
-  - pyproj
-  - fiona
-  - rasterio
-  - gdal          # helps keep GDAL aligned
-  - rtree
-  - cartopy
-  - pyogrio
-
-  # Mapping / tiles / web maps
-  - folium
-  - branca
-  - contextily
-  - xyzservices
-  - mercantile
-  - geoplot
-
-  # other viz
-  - bokeh
-  - holoviews
-  - hvplot
-  - colorcet
-  - pyviz_comms
-
-  # OSM / movement / classification
-  - osmnx
-  - movingpandas
-  - mapclassify
-  - jenkspy
-  - geopy
-  - geographiclib
-
-  # Utilities
-  - requests
-  - pyyaml
-  - tqdm
-  - networkx
-  - jellyfish
-  - json5
-  - us
-  - census
-  - websocket-client
-
-  # Performance
-  - numba
-  - llvmlite
+  - pip:
+    # Jupyter
+    - jupyterlab==4.7.0
+    - notebook==7.7.0
+    - ipykernel==7.4.0
+    - ipywidgets==8.1.9
+    # Core scientific stack
+    - numpy==2.5.5
+    - pandas==3.1.2
+    - scikit-learn==1.10.0
+    - matplotlib==3.11.2
+    - seaborn==0.13.2
+    - plotly==7.2.0
+    # Geo stack
+    - geopandas==1.2.1
+    - shapely==2.2.0
+    - pyproj==3.8.0
+    - pyogrio==0.13.0
+    - rasterio==1.5.2
+    - earthpy==1.0.0
+    # Mapping / tiles / web maps
+    - folium==1.0.0
+    - contextily==1.7.1
+    - xyzservices==2026.9.1
+    - pydeck==0.9.4
+    - mapclassify==2.11.0
+    - jenkspy==0.4.1
+    # Other viz
+    - holoviews==1.23.2
+    - hvplot==0.13.0
+    - geoviews==1.16.0
+    # OSM / networks / movement
+    - osmnx==2.2.0
+    - networkx==3.7
+    - movingpandas==0.23.0
+    # Web data / APIs
+    - requests==2.34.2
+    - geopy==2.5.0
+    - census==0.8.27
+    - us==4.0.0

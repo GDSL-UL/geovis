@@ -38,7 +38,7 @@ The seeds:
 
 - Growth of the “web”
 
-- From experimental validation to scaled up insfrastructure
+- From experimental validation to scaled up infrastructure
 
 - Free software (e.g. “Free as in Freedom”)
 

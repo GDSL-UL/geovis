@@ -10,7 +10,7 @@
   <meta name="generator" content="quarto-1.6.32">
 
   <meta name="author" content="Elisabetta Pietrostefani">
-  <title>Dashboards</title>
+  <title>Dashboards and WebGL Maps</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -325,7 +325,7 @@
     <div class="slides">
 
 <section id="title-slide" class="quarto-title-block center">
-  <h1 class="title">Dashboards</h1>
+  <h1 class="title">Dashboards and WebGL Maps</h1>
   <p class="subtitle">ENVS 456 - Advanced Geovisualisation, week 10</p>
 
 <div class="quarto-title-authors">
@@ -340,9 +340,9 @@ Elisabetta Pietrostefani
 <section id="today" class="title-slide slide level1 center">
 <h1>Today</h1>
 <ul>
-<li>What?</li>
-<li>Why?</li>
-<li>How?</li>
+<li>Dashboards: what? why? how?</li>
+<li>From dashboards to (static) interactive maps</li>
+<li>WebGL maps</li>
 </ul>
 </section>
 
@@ -429,7 +429,7 @@ Elisabetta Pietrostefani
 <p>Critical considerations</p>
 <ul>
 <li>Mechanistic view of complex/human systems</li>
-<li>Reductionist: Focus only on what can (and is) be measured</li>
+<li>Reductionist: Focus only on what can be (and is) measured</li>
 <li>Bias: What is measured? What is left out?</li>
 </ul>
 </section>
@@ -512,6 +512,108 @@ Elisabetta Pietrostefani
 <li>Not only display of information</li>
 <li>Interactivity fits more into one screen</li>
 <li>“Purpose-built GIS”</li>
+</ul>
+</section>
+
+<section id="from-dashboards-to-static-interactive-maps" class="title-slide slide level1 center">
+<h1>From dashboards to (static) interactive maps</h1>
+
+</section>
+
+<section id="served-vs-static" class="title-slide slide level1 center">
+<h1>Served vs static</h1>
+<ul>
+<li><strong>Served</strong> dashboards (e.g.&nbsp;Panel, Dash, Streamlit, Shiny): a server runs Python/R code at every interaction
+<ul>
+<li>Powerful, but they need to be hosted and kept running</li>
+</ul></li>
+<li><strong>Static</strong> interactive documents (an <code>.html</code> file): no server, everything happens in the browser
+<ul>
+<li>All the data the map needs must be embedded in the file</li>
+<li>The file grows with the data: select rows and columns, aggregate</li>
+</ul></li>
+<li>Assignment II: the exported <code>.html</code> file must work on its own</li>
+</ul>
+</section>
+
+<section id="webgl-maps" class="title-slide slide level1 center">
+<h1>WebGL maps</h1>
+<ul>
+<li>WebGL: a JavaScript API for rendering graphics with the GPU, in the browser</li>
+<li>Leaflet (Folium) draws each feature as an element of the page: slow beyond some thousands of features</li>
+<li>WebGL renders hundreds of thousands of features at interactive speed, in 2D and 3D</li>
+<li><a href="https://deck.gl">deck.gl</a>: open-source framework for large-scale visual analytics (Wang, 2019)</li>
+<li><a href="https://deckgl.readthedocs.io">pydeck</a>: its Python bindings; maps can be exported as static <code>.html</code></li>
+</ul>
+</section>
+
+<section id="layers" class="title-slide slide level1 center">
+<h1>Layers</h1>
+<ul>
+<li>Points: <code>ScatterplotLayer</code></li>
+<li>Aggregation (computed in the browser): <code>HexagonLayer</code>, <code>HeatmapLayer</code>, <code>GridLayer</code></li>
+<li>Flows: <code>ArcLayer</code>, <code>LineLayer</code></li>
+<li>Trajectories: <code>PathLayer</code>, <code>TripsLayer</code></li>
+<li>Any geometry: <code>GeoJsonLayer</code></li>
+</ul>
+</section>
+
+<section id="section-6" class="title-slide slide level1 center">
+<h1></h1>
+<center>
+<p><img alt="Hexagonal aggregation in 3D of the events of organised violence in the Americas (UCDP GED)" data-src="./figs/w10_hexagons.png" width="90%"></p>
+</center>
+<p>Events of organised violence in the Americas, 1989-2025 (<code>HexagonLayer</code>). Data: UCDP GED 26.1.</p>
+</section>
+
+<section id="section-7" class="title-slide slide level1 center">
+<h1></h1>
+<center>
+<p><img alt="Bike-sharing flows in Jersey City and Hoboken drawn as arcs" data-src="./figs/w10_arcs.png" width="90%"></p>
+</center>
+<p>Citi Bike flows in Jersey City and Hoboken, March 2024 (<code>ArcLayer</code>).</p>
+</section>
+
+<section id="d-handle-with-care" class="title-slide slide level1 center">
+<h1>3D: handle with care</h1>
+<ul>
+<li>Height is a powerful visual variable, but:
+<ul>
+<li>Perspective: distant columns look smaller than close ones</li>
+<li>Occlusion: tall columns hide what lies behind them</li>
+<li>Extreme values flatten everything else</li>
+</ul></li>
+<li>Encode the same variable with colour as well (redundancy)</li>
+<li>Choose the initial view (zoom, pitch, bearing) carefully, and let users rotate the map</li>
+<li>The size of the aggregation units changes the pattern (MAUP)</li>
+</ul>
+</section>
+
+<section id="fews-mistakes-on-a-map" class="title-slide slide level1 center">
+<h1>Few’s mistakes, on a map</h1>
+<ul>
+<li><em>Exceeding a single screen</em>: the initial view frames the story</li>
+<li><em>Inadequate context</em>: title, legend, tooltips, sources</li>
+<li><em>Inaccurate encoding of quantitative data</em>: 3D heights, symbol size (radius vs area)</li>
+<li><em>Display cluttering</em>: too many layers, busy basemaps</li>
+<li><em>Colour mis/overuse</em>: saturated colours on dark basemaps</li>
+</ul>
+</section>
+
+<section id="todays-lab" class="title-slide slide level1 center">
+<h1>Today’s lab</h1>
+<ul>
+<li>WebGL maps with <code>pydeck</code>: points, hexagons, arcs, trajectories</li>
+<li>How heavy is your map? Data and size of the <code>.html</code> file</li>
+<li>Assignment II: an interactive WebGL map is one of the options for the final product</li>
+</ul>
+</section>
+
+<section id="references" class="title-slide slide level1 center">
+<h1>References</h1>
+<ul>
+<li>Few, S. (2006). <em>Information Dashboard Design: The Effective Visual Communication of Data</em>. O’Reilly.</li>
+<li>Wang, Y. (2019). Deck.gl: Large-scale Web-based Visual Analytics Made Easy. <em>arXiv:1910.08865</em>. https://arxiv.org/abs/1910.08865</li>
 </ul>
 
 </section>

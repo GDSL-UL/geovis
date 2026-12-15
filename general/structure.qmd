@@ -54,9 +54,9 @@
 
 **Week 10 GF** Central Teaching Lab: PC Teaching Centre BLUE ZONE (1 - 4pm)
 
--   Lecture: Dashboards.
+-   Lecture: Dashboards and WebGL maps.
 
--   Lab: Dashboards with Panel.
+-   Lab: WebGL maps with pydeck.
     
 **Week 11 GF** Central Teaching Lab: PC Teaching Centre BLUE ZONE (2 - 4pm)
 

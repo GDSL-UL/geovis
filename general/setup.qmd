@@ -12,6 +12,8 @@ We will use `Miniconda` to handle our working environment.
 
 *Miniconda is a free minimal installer for conda. It is a small bootstrap version of Anaconda that includes only conda, Python, the packages they both depend on, and a small number of other useful packages.*
 
+In this course, Miniconda only provides Python: all the other packages are installed with `pip`, as listed in the `geovis.yml` file.
+
 ---
 
 ## Set up Miniconda (and Python) on MS Windows {.unnumbered}
@@ -64,13 +66,11 @@ geovis/
 
 <img src="../img/windows_anaconda.png" width="80%">
 
-4. In the **Anaconda Prompt**, run the following, one at the time:
-	- `conda install -n base -c conda-forge conda-libmamba-solver -y`
-	- `conda config --set solver libmamba`
-	- `conda config --set channel_priority strict`
-	- `conda env create -f "C:\Users\yourname\AnyFolder\geovis\geovis.yml"`
+4. In the **Anaconda Prompt**, run: `conda env create -f "C:\Users\yourname\AnyFolder\geovis\geovis.yml"`
 
 5. If you are prompted any questions, press `y`. This process will install all the packages necessary to carry out the lab sessions.
+
+   **Important:** do not install or update packages in the `geovis` environment with `conda install`. If you need an additional package (e.g. for your assignments), activate the environment and use `pip install package-name`.
 
 6. In the **Anaconda Prompt** write and run: `conda activate geovis`. This activates your working environment.
 
@@ -133,7 +133,7 @@ To install Miniconda on your personal laptop, follow the instructions [here](htt
 
 **Example fictional path (Mac):** `/Users/yourname/Library/CloudStorage/Dropbox/geovis/`
 
-2. Download the [data](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/GDSL-UL/wma/tree/main/data) and the [images](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/GDSL-UL/wma/tree/main/labs_img) for running and rendering the Jupyter notebooks.
+2. Download the [data](https://downgit.github.io/#/home?url=https://github.com/GDSL-UL/wma/tree/main/data) and the [images](https://downgit.github.io/#/home?url=https://github.com/GDSL-UL/wma/tree/main/labs_img) for running and rendering the Jupyter notebooks.
 
 3. Unzip the folders and move the nested folders into the folder `geovis`.
 
@@ -162,13 +162,11 @@ geovis/
 
 3. Open the **Terminal**.
 
-4. In the **Anaconda Prompt**, run the following, one at the time:
-   - `conda install -n base -c conda-forge conda-libmamba-solver -y`
-   - `conda config --set solver libmamba`
-   - `conda config --set channel_priority strict`
-   - `conda env create -f "/Users/yourname/Documents/geovis/geovis.yml"`
+4. In the **Terminal**, run: `conda env create -f "/Users/yourname/Documents/geovis/geovis.yml"`
 
 5. If you are prompted any questions, press `y`. This process will install all the packages necessary to carry out the lab sessions.
+
+   **Important:** do not install or update packages in the `geovis` environment with `conda install`. If you need an additional package (e.g. for your assignments), activate the environment and use `pip install package-name`.
 
 6. Activate the environment: `conda activate geovis`
 

@@ -12,8 +12,8 @@ In this assessment, you will have the opportunity to explore different sources a
 
 1. **Context and Problem**: Identify a research problem with a geographical connotation. Discuss concisely recent research around it in physical or human geography (around 7–8 references). Introduce how you will explore and visualise dimensions of the problem (e.g., gentrification, access to healthy food in cities, urban heat islands, etc.).
 2. **Data and Backend**: Draft a list of spatial datasets relevant to your research problem and demonstrate your ability to develop your own API request function in Python. Include datasets containing spatial information or linkable to other spatial sources. Highlight the data/variables worth considering and their role in representing the problem. Demonstrate your understanding of core "backend" web mapping concepts. Include an explanation of how tilesets, client-server architecture, and APIs are implemented and contribute to your map's functionality.
-4. **Design**: Create Good Looking static maps to represent your datasets, focusing on spatial units (e.g., buildings, cities). Move onto interactive visualisation with folium, incorporating interactivity for categorical and numerical variables. Seek feedback to refine your ideas. Use inspiration from web map examples discussed in the course to ensure effective representation of data.
-5. **Assemblage**: Address design considerations, including the map's extent, zoom levels, and variable visibility at different zoom levels. Ensure consistency and aesthetic appeal to complete this stage successfully.
+3. **Design**: Create Good Looking static maps to represent your datasets, focusing on spatial units (e.g., buildings, cities). Move onto interactive visualisation with folium, incorporating interactivity for categorical and numerical variables. Seek feedback to refine your ideas. Use inspiration from web map examples discussed in the course to ensure effective representation of data.
+4. **Assemblage**: Address design considerations, including the map's extent, zoom levels, and variable visibility at different zoom levels. Ensure consistency and aesthetic appeal to complete this stage successfully.
 
 ## Expected Content
 
@@ -29,9 +29,9 @@ In this assessment, you will have the opportunity to explore different sources a
 - ~100  w. to summarise your research problem and how you tackled it by means of geovisualisation tools (Conclusion).
 
 
-**You CANNOT employ for your main maps the following libraries: Holoviews, Geoviews, and Plotly**
+**You CANNOT employ the following libraries for your maps (static or interactive): Holoviews, Geoviews, and Plotly.** You can use them for non-cartographic charts that support your narrative (e.g. time series, scatter plots, bar charts).
 
-## Evaulation
+## Evaluation
 The assignment will be evaluated based on 3 main pillars, on which you will have to be successful to achieve a good mark:
 
 1.  **Narrative**. The ability to identify and present a research problem, motivate and justify one's map, as well as the ability to bring each component of the assignment into a coherent whole that "fits together".
@@ -42,6 +42,6 @@ The assignment will be evaluated based on 3 main pillars, on which you will have
 
 This assessment includes several elements that will help you improve critical aspects of your web mapping skills:
 
-- **Design**: this is not about making maps, this is about making good maps. And behind every good map there is a set of conscious choices that you will have to think throug to be successful (what map? what data? how to present the data? etc.). 
+- **Design**: this is not about making maps, this is about making good maps. And behind every good map there is a set of conscious choices that you will have to think through to be successful (what map? what data? how to present the data? etc.). 
 - **Technology**: at the end of the day, building good web maps requires solid understanding of current technology that goes beyond what the average person can be expected to know. In this assignment, you will need to demonstrate you are proficient in a series of tasks manipulating geospatial data in a web environment. 
 - **Presentation**: in many real-world contexts, your work is as good as it can come across to the audience it is intended to. This means that it is vital to be able to communicate not only what you are doing but why and on what building blocks it is based on.

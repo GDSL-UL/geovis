@@ -21,18 +21,18 @@ Roxby Building, University of Liverpool - 74 Bedford St S, Liverpool, L69 7ZT
 
 ### Aims
 
-This module aims to equip students with an advanced understanding of geovisualisation principles and techniques, combining theoretical knowledge of map design with practical computational skills. Students will apply these skills to address geographic research problems, utilizing the internet as both a source of geographical data and an analytical platform. The module also aims to help students create effective visual narratives on human and physical geography-related issues, by allowing them to employ advanced methods such as network analysis and basic simulation models.
+This module aims to equip students with an advanced understanding of geovisualisation principles and techniques, combining theoretical knowledge of map design with practical computational skills. Students will apply these skills to address geographic research problems, utilizing the internet as both a source of geographical data and an analytical platform. The module also aims to help students create effective visual narratives on human and physical geography-related issues, by allowing them to employ advanced methods such as street network analysis, satellite image classification, and the analysis of spatio-temporal mobility data.
 
 ### Learning Outcomes
 
 By the end of the module, students will:
 
  - Acquire a deep understanding of theoretical principles in cartography.
- - Develope advanced and grounded skills in the design of both static and dynamic maps in computational environments.
+ - Develop advanced and grounded skills in the design of both static and dynamic maps in computational environments.
  - Understand the infrastructure of spatial data formats and web-based applications.
  - Master the acquisition and manipulation of data from the web, and the design of web-based visualisation and analysis.
 
-Moreover, at the end of the module, they should able to:
+Moreover, at the end of the module, they should be able to:
 
  1. Visualise and represent geo-data through static and dynamic maps. 
  2. Collect Web-based data. 
@@ -47,11 +47,11 @@ Moreover, at the end of the module, they should able to:
 
 *Teams Forum*. Asynchronous written feedback will be provided via Teams. Students are encouraged to contribute by asking and answering questions relating to the module content. Staff will monitor the forum Monday to Friday 9am-5pm, but it will be open to students to make contributions at all times. Response time will vary depending on the complexity of the question and staff availability.
 
-***Direct emails will not be replied to, unless they pertain personal questions*.**
+***Direct emails will not be replied to, unless they pertain to personal questions*.**
 
 Queries regarding deadlines, extenuating circumstances requests, etc. should be addressed to:
 envsci [at] liverpool.ac.uk
 
 ### Assessment:
 
-Two pieces of coursework ([Assignment 1](https://gdsl-ul.github.io/wma/general/assignmentI.html) 50% and [Assignment 2](https://gdsl-ul.github.io/wma/general/assignmentI.html) 50%). See guidilines on the assignment pages, submission and marking criteria [here](https://gdsl-ul.github.io/wma/general/assessments.html).
+Two pieces of coursework ([Assignment 1](https://gdsl-ul.github.io/wma/general/assignmentI.html) 50% and [Assignment 2](https://gdsl-ul.github.io/wma/general/assignmentII.html) 50%). See guidelines on the assignment pages, submission and marking criteria [here](https://gdsl-ul.github.io/wma/general/assessment.html).
