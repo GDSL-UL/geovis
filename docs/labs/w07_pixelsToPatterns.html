@@ -164,8 +164,7 @@ window.Quarto = {
     <div class="sidebar-title mb-0 py-0">
       <a href="../">Advanced Geovisualisation</a> 
         <div class="sidebar-tools-main">
-    <a href="https://github.com/GDSL-UL/wma" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
-    <a href="../Advanced-Geovisualisation.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+    <a href="https://github.com/GDSL-UL/geovis" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
 </div>
     </div>
       </div>
@@ -251,7 +250,7 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../labs/w09_mobility.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">GPS Traces and Animations</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Movement: Trajectories, Flows and Simulation</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -301,7 +300,7 @@ window.Quarto = {
   </ul></li>
   </ul></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.dev/GDSL-UL/wma/blob/main/labs/w07_pixelsToPatterns.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.dev/GDSL-UL/geovis/blob/main/labs/w07_pixelsToPatterns.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -405,12 +404,12 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p>The <strong>Lecture slides</strong> can be found <a href="https://github.com/GDSL-UL/wma/blob/main/lectures/w07_pixels.pdf">here</a>.</p>
-<p>This <strong>lab</strong>’s notebook can be downloaded from <a href="https://github.com/GDSL-UL/wma/blob/main/labs/w07_pixelsToPatterns.ipynb">here</a>.</p>
+<p>The <strong>Lecture slides</strong> can be found <a href="https://github.com/GDSL-UL/geovis/blob/main/lectures/w07_pixels.pdf">here</a>.</p>
+<p>This <strong>lab</strong>’s notebook can be downloaded from <a href="https://github.com/GDSL-UL/geovis/blob/main/labs/w07_pixelsToPatterns.ipynb">here</a>.</p>
 </section>
 <section id="import-libraries" class="level2" data-number="7.2">
 <h2 data-number="7.2" class="anchored" data-anchor-id="import-libraries"><span class="header-section-number">7.2</span> Import Libraries</h2>
-<p>All the libraries used in this lab are included in the <code>geovis</code> environment (see the <a href="https://gdsl-ul.github.io/wma/general/setup.html">set-up instructions</a>).</p>
+<p>All the libraries used in this lab are included in the <code>geovis</code> environment (see the <a href="https://gdsl-ul.github.io/geovis/general/setup.html">set-up instructions</a>).</p>
 <div id="imports" class="cell" data-execution_count="1">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> os</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> glob</span>
@@ -1852,7 +1851,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/gdsl-ul\.github\.io\/wma");
+      var filterRegex = new RegExp("https:\/\/gdsl-ul\.github\.io\/geovis");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
@@ -2187,8 +2186,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../labs/w09_mobility.html" class="pagination-link" aria-label="GPS Traces and Animations">
-        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">GPS Traces and Animations</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../labs/w09_mobility.html" class="pagination-link" aria-label="Movement: Trajectories, Flows and Simulation">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Movement: Trajectories, Flows and Simulation</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -2196,11 +2195,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Advanced Geovisualisation by Gabriele Filomena, Elisabetta Pietrostefani.</p>
+<p>Advanced Geovisualisation by Gabriele Filomena, Elisabetta Pietrostefani. Content licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, code under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.dev/GDSL-UL/wma/blob/main/labs/w07_pixelsToPatterns.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.dev/GDSL-UL/geovis/blob/main/labs/w07_pixelsToPatterns.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
 </div>

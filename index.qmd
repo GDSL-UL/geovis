@@ -3,10 +3,10 @@
 
 This is the website for "Advanced Geovisualisation" (module **ENVS456**) at the University of Liverpool. This course is designed by Dr. Gabriele Filomena and Dr. Elisabetta Pietrostefani from the Geographic Data Science Lab at the University of Liverpool, United Kingdom.
 
-The website is **free to use** and is licensed under the [Attribution-NonCommercial-NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/). A compilation of this web course is hosted as a GitHub repository that you can access:
+The website is **free to use** and is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) licence (CC BY-SA 4.0); the code is licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) (GPL-3.0). The datasets used in the labs come from third parties and remain subject to their own licences. A compilation of this web course is hosted as a GitHub repository that you can access:
 
--   As an [html website](https://gdsl-ul.github.io/wma).
--   As a [GitHub repository](https://github.com/GDSL-UL/wma).
+-   As an [html website](https://gdsl-ul.github.io/geovis).
+-   As a [GitHub repository](https://github.com/GDSL-UL/geovis).
 
 
 ## Contact 2025-26 {.unnumbered}
@@ -54,4 +54,4 @@ envsci [at] liverpool.ac.uk
 
 ### Assessment:
 
-Two pieces of coursework ([Assignment 1](https://gdsl-ul.github.io/wma/general/assignmentI.html) 50% and [Assignment 2](https://gdsl-ul.github.io/wma/general/assignmentII.html) 50%). See guidelines on the assignment pages, submission and marking criteria [here](https://gdsl-ul.github.io/wma/general/assessment.html).
+Two pieces of coursework ([Assignment 1](https://gdsl-ul.github.io/geovis/general/assignmentI.html) 50% and [Assignment 2](https://gdsl-ul.github.io/geovis/general/assignmentII.html) 50%). See guidelines on the assignment pages, submission and marking criteria [here](https://gdsl-ul.github.io/geovis/general/assessment.html).

@@ -137,8 +137,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div class="sidebar-title mb-0 py-0">
       <a href="../">Advanced Geovisualisation</a> 
         <div class="sidebar-tools-main">
-    <a href="https://github.com/GDSL-UL/wma" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
-    <a href="../Advanced-Geovisualisation.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+    <a href="https://github.com/GDSL-UL/geovis" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
 </div>
     </div>
       </div>
@@ -224,7 +223,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../labs/w09_mobility.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">GPS Traces and Animations</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Movement: Trajectories, Flows and Simulation</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -256,7 +255,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#part-iv-trajectories" id="toc-part-iv-trajectories" class="nav-link" data-scroll-target="#part-iv-trajectories"><span class="header-section-number">8.5</span> Part IV: Trajectories</a></li>
   <li><a href="#pydeck-in-your-assignment-ii" id="toc-pydeck-in-your-assignment-ii" class="nav-link" data-scroll-target="#pydeck-in-your-assignment-ii"><span class="header-section-number">8.6</span> pydeck in your Assignment II</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.dev/GDSL-UL/wma/blob/main/labs/w10_pydeck.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.dev/GDSL-UL/geovis/blob/main/labs/w10_pydeck.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -292,8 +291,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>The <strong>Lecture slides</strong> can be found <a href="https://github.com/GDSL-UL/wma/raw/main/lectures/w10_dashboards.html">here</a>.</p>
-<p>This <strong>lab</strong>’s notebook can be downloaded from <a href="https://github.com/GDSL-UL/wma/blob/main/labs/w10_pydeck.ipynb">here</a>.</p>
+<p>The <strong>Lecture slides</strong> can be found <a href="https://gdsl-ul.github.io/geovis/lectures/w10_dashboards.html">here</a>.</p>
+<p>This <strong>lab</strong>’s notebook can be downloaded from <a href="https://github.com/GDSL-UL/geovis/blob/main/labs/w10_pydeck.ipynb">here</a>.</p>
 <section id="why-webgl-maps" class="level2" data-number="8.1">
 <h2 data-number="8.1" class="anchored" data-anchor-id="why-webgl-maps"><span class="header-section-number">8.1</span> Why WebGL maps?</h2>
 <p>The interactive maps we built with <code>folium</code> are rendered by <a href="https://leafletjs.com/">Leaflet</a>: every point, line or polygon becomes an element of the web page. This works very well for a few thousand features, but it becomes slow when we move to tens or hundreds of thousands of them.</p>
@@ -1051,7 +1050,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/gdsl-ul\.github\.io\/wma");
+      var filterRegex = new RegExp("https:\/\/gdsl-ul\.github\.io\/geovis");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
@@ -1381,8 +1380,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../labs/w09_mobility.html" class="pagination-link" aria-label="GPS Traces and Animations">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">GPS Traces and Animations</span></span>
+      <a href="../labs/w09_mobility.html" class="pagination-link" aria-label="Movement: Trajectories, Flows and Simulation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Movement: Trajectories, Flows and Simulation</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
@@ -1392,11 +1391,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Advanced Geovisualisation by Gabriele Filomena, Elisabetta Pietrostefani.</p>
+<p>Advanced Geovisualisation by Gabriele Filomena, Elisabetta Pietrostefani. Content licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, code under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.dev/GDSL-UL/wma/blob/main/labs/w10_pydeck.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.dev/GDSL-UL/geovis/blob/main/labs/w10_pydeck.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
 </div>

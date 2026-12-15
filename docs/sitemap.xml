@@ -1,63 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://gdsl-ul.github.io/wma/index.html</loc>
-    <lastmod>2026-12-15T16:31:47.145Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/index.html</loc>
+    <lastmod>2026-12-15T19:51:57.575Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/general/structure.html</loc>
-    <lastmod>2026-12-15T18:13:40.628Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/general/structure.html</loc>
+    <lastmod>2026-12-15T19:51:57.578Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/general/assessment.html</loc>
-    <lastmod>2026-12-15T17:40:54.763Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/general/assessment.html</loc>
+    <lastmod>2026-12-15T19:51:56.281Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/general/assignmentI.html</loc>
+    <loc>https://gdsl-ul.github.io/geovis/general/assignmentI.html</loc>
     <lastmod>2026-12-15T16:55:06.177Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/general/assignmentII.html</loc>
+    <loc>https://gdsl-ul.github.io/geovis/general/assignmentII.html</loc>
     <lastmod>2026-12-15T17:40:45.601Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/general/setup.html</loc>
-    <lastmod>2026-12-15T18:08:38.879Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/general/setup.html</loc>
+    <lastmod>2026-12-15T19:51:56.283Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/labs/w01_intro.html</loc>
-    <lastmod>2026-12-15T17:51:06.332Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/labs/w01_intro.html</loc>
+    <lastmod>2026-12-15T19:51:56.290Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/labs/w02_staticMaps.html</loc>
-    <lastmod>2026-12-15T17:58:47.908Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/labs/w02_staticMaps.html</loc>
+    <lastmod>2026-12-15T19:51:56.317Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/labs/w03_interactiveMaps.html</loc>
-    <lastmod>2026-12-15T18:09:54.291Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/labs/w03_interactiveMaps.html</loc>
+    <lastmod>2026-12-15T19:51:56.527Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/labs/w04_webArch.html</loc>
-    <lastmod>2026-12-15T18:08:37.785Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/labs/w04_webArch.html</loc>
+    <lastmod>2026-12-15T19:51:56.874Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/labs/w06_OSM.html</loc>
-    <lastmod>2026-12-15T17:00:31.039Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/labs/w06_OSM.html</loc>
+    <lastmod>2026-12-15T19:56:23.588Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/labs/w07_pixelsToPatterns.html</loc>
-    <lastmod>2026-12-15T17:09:45.383Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/labs/w07_pixelsToPatterns.html</loc>
+    <lastmod>2026-12-15T19:51:56.938Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/labs/w09_mobility.html</loc>
-    <lastmod>2026-12-15T18:18:31.648Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/labs/w09_mobility.html</loc>
+    <lastmod>2026-12-15T19:51:57.964Z</lastmod>
   </url>
   <url>
-    <loc>https://gdsl-ul.github.io/wma/labs/w10_pydeck.html</loc>
-    <lastmod>2026-12-15T18:03:21.619Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gdsl-ul.github.io/wma/Advanced-Geovisualisation.pdf</loc>
-    <lastmod>2026-12-15T18:57:52.846Z</lastmod>
+    <loc>https://gdsl-ul.github.io/geovis/labs/w10_pydeck.html</loc>
+    <lastmod>2026-12-15T19:51:57.495Z</lastmod>
   </url>
 </urlset>

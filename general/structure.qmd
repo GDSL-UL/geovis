@@ -18,13 +18,13 @@
 
 -   Lab: Interactive Maps with Folium.
 
-**Week 4 EP** Central Teaching Lab: PC Teaching Centre BLUE ZONE (1 - 4pm)
+**Week 4 GF** Central Teaching Lab: PC Teaching Centre BLUE ZONE (1 - 4pm)
 
 -   Lecture: The Web's Architecture
 
 -   Lab: Web Architectures and APIs in Python.
 
-**Week 5 EP** Central Teaching Lab: PC Teaching Centre BLUE ZONE (2 - 4pm)
+**Week 5 GF** Central Teaching Lab: PC Teaching Centre BLUE ZONE (2 - 4pm)
 
 -   Lab only: Review & Assignment I clinic.
 
@@ -48,17 +48,17 @@
 
 **Week 9 GF** Central Teaching Lab: PC Teaching Centre BLUE ZONE (1 - 4pm)
 
--   Lecture: Time and Flows.
+-   Lecture: Movement: Trajectories, Flows and Simulation.
 
--   Lab: Visualising Flows in Python.
+-   Lab: Trajectories, Flows and Agent-Based Simulation in Python.
 
-**Week 10 GF** Central Teaching Lab: PC Teaching Centre BLUE ZONE (1 - 4pm)
+**Week 10 EP** Central Teaching Lab: PC Teaching Centre BLUE ZONE (1 - 4pm)
 
 -   Lecture: Dashboards and WebGL maps.
 
 -   Lab: WebGL maps with pydeck.
     
-**Week 11 GF** Central Teaching Lab: PC Teaching Centre BLUE ZONE (2 - 4pm)
+**Week 11 EP** Central Teaching Lab: PC Teaching Centre BLUE ZONE (2 - 4pm)
 
 -   Lab only: Review & Assignment II clinic.
 

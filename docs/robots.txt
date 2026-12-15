@@ -1,1 +1,1 @@
-Sitemap: https://gdsl-ul.github.io/wma/sitemap.xml
+Sitemap: https://gdsl-ul.github.io/geovis/sitemap.xml

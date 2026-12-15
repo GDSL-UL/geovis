@@ -37,7 +37,7 @@ In this course, Miniconda only provides Python: all the other packages are insta
    **Example fictional path (Windows, personal laptop):** `C:\Users\YourName\Documents\geovis\`  
    **Example path (Windows, UoL machine):** `M:\geovis\`
 
-2. Download the [data](https://downgit.github.io/#/home?url=https://github.com/GDSL-UL/wma/tree/main/data) and the [images](https://downgit.github.io/#/home?url=https://github.com/GDSL-UL/wma/tree/main/labs_img) for running and rendering the Jupyter notebooks.
+2. Download the [data](https://downgit.github.io/#/home?url=https://github.com/GDSL-UL/geovis/tree/main/data) and the [images](https://downgit.github.io/#/home?url=https://github.com/GDSL-UL/geovis/tree/main/labs_img) for running and rendering the Jupyter notebooks.
 
 3. Unzip the folders and move the nested folders into the folder `geovis`.
 
@@ -56,7 +56,7 @@ geovis/
 
 ### Set up the Python Environment {.unnumbered}
 
-1. Download the `geovis.yml` from GitHub by clicking `Download raw file`, top right, [at this page](https://github.com/GDSL-UL/wma/blob/main/geovis.yml).
+1. Download the `geovis.yml` from GitHub by clicking `Download raw file`, top right, [at this page](https://github.com/GDSL-UL/geovis/blob/main/geovis.yml).
 
 2. Save it in the folder `geovis` created before.
 
@@ -91,7 +91,7 @@ geovis/
 
 ### Start a Lab Session {.unnumbered}
 
-1. Download the Jupyter Notebook of the session in your folder. Choose one Jupyter notebook from [here](https://github.com/GDSL-UL/wma/tree/main/labs) and click `Download raw file` as shown below.
+1. Download the Jupyter Notebook of the session in your folder. Choose one Jupyter notebook from [here](https://github.com/GDSL-UL/geovis/tree/main/labs) and click `Download raw file` as shown below.
 
 <img src="../img/raw.png" width="80%">
 
@@ -133,7 +133,7 @@ To install Miniconda on your personal laptop, follow the instructions [here](htt
 
 **Example fictional path (Mac):** `/Users/yourname/Library/CloudStorage/Dropbox/geovis/`
 
-2. Download the [data](https://downgit.github.io/#/home?url=https://github.com/GDSL-UL/wma/tree/main/data) and the [images](https://downgit.github.io/#/home?url=https://github.com/GDSL-UL/wma/tree/main/labs_img) for running and rendering the Jupyter notebooks.
+2. Download the [data](https://downgit.github.io/#/home?url=https://github.com/GDSL-UL/geovis/tree/main/data) and the [images](https://downgit.github.io/#/home?url=https://github.com/GDSL-UL/geovis/tree/main/labs_img) for running and rendering the Jupyter notebooks.
 
 3. Unzip the folders and move the nested folders into the folder `geovis`.
 
@@ -154,7 +154,7 @@ geovis/
 
 ### Set up the Python Environment {.unnumbered}
 
-1. Download the `geovis.yml` from GitHub by clicking `Download raw file`, top right, [at this page](https://github.com/GDSL-UL/wma/blob/main/geovis.yml).
+1. Download the `geovis.yml` from GitHub by clicking `Download raw file`, top right, [at this page](https://github.com/GDSL-UL/geovis/blob/main/geovis.yml).
 
 <img src="../img/raw_env.png" width="80%">
 
@@ -176,7 +176,7 @@ geovis/
 
 ### Start a Lab Session {.unnumbered}
 
-1. Download the Jupyter Notebook of the session in your folder. Choose one Jupyter notebook from [here](https://github.com/GDSL-UL/wma/tree/main/labs) and click `Download raw file` as shown below.
+1. Download the Jupyter Notebook of the session in your folder. Choose one Jupyter notebook from [here](https://github.com/GDSL-UL/geovis/tree/main/labs) and click `Download raw file` as shown below.
 
 <img src="../img/raw.png" width="80%">
 

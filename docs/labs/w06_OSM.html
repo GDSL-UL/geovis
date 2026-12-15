@@ -138,8 +138,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div class="sidebar-title mb-0 py-0">
       <a href="../">Advanced Geovisualisation</a> 
         <div class="sidebar-tools-main">
-    <a href="https://github.com/GDSL-UL/wma" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
-    <a href="../Advanced-Geovisualisation.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+    <a href="https://github.com/GDSL-UL/geovis" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
 </div>
     </div>
       </div>
@@ -225,7 +224,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../labs/w09_mobility.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">GPS Traces and Animations</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Movement: Trajectories, Flows and Simulation</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -259,7 +258,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#fetching-other-networks-with-osmnx" id="toc-fetching-other-networks-with-osmnx" class="nav-link" data-scroll-target="#fetching-other-networks-with-osmnx"><span class="header-section-number">5.4</span> Fetching other networks with OSMNX</a></li>
   <li><a href="#retrieving-other-osm-data" id="toc-retrieving-other-osm-data" class="nav-link" data-scroll-target="#retrieving-other-osm-data"><span class="header-section-number">5.5</span> Retrieving Other OSM data</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.dev/GDSL-UL/wma/blob/main/labs/w06_OSM.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.dev/GDSL-UL/geovis/blob/main/labs/w06_OSM.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -300,8 +299,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li>OSMnx examples: https://github.com/gboeing/osmnx-examples</li>
 <li>pyrosm examples: https://pyrosm.readthedocs.io/en/latest/basics.html#read-street-networks</li>
 </ul>
-<p>The <strong>Lecture slides</strong> can be found <a href="https://github.com/GDSL-UL/wma/raw/main/lectures/w06_osm.pdf">here</a>.</p>
-<p>This <strong>lab</strong>’s notebook can be downloaded from <a href="https://github.com/GDSL-UL/wma/blob/main/labs/w06_osm.ipynb">here</a>.</p>
+<p>The <strong>Lecture slides</strong> can be found <a href="https://github.com/GDSL-UL/geovis/raw/main/lectures/w06_osm.pdf">here</a>.</p>
+<p>This <strong>lab</strong>’s notebook can be downloaded from <a href="https://github.com/GDSL-UL/geovis/blob/main/labs/w06_OSM.ipynb">here</a>.</p>
 <section id="what-is-openstreetmap" class="level2" data-number="5.1">
 <h2 data-number="5.1" class="anchored" data-anchor-id="what-is-openstreetmap"><span class="header-section-number">5.1</span> What is OpenStreetMap?</h2>
 <p>OpenStreetMap is a free and open map service. It is a collaborative global effort to collect free and open geodata. <em>Source: <a href="https://wiki.openstreetmap.org/wiki/Logos">wiki.openstreetmap.org</a></em>. OpenStreetMap (OSM) is a global collaborative (crowd-sourced) database and project that aims at creating a free editable map of the world containing of information about our environment. It contains data about streets, buildings, different services, and landuse, to mention just a few.</p>
@@ -335,7 +334,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>A useful feature of <code>OSMNx</code> is its easy-to-use tools to download <a href="http://www.openstreetmap.org">OpenStreetMap</a> data via the project’s <a href="http://wiki.openstreetmap.org/wiki/Overpass_API">OverPass API</a>. In this section, we will learn how to download and visualise the street network and additional data from OpenStreetMap covering different areas of interest.</p>
 <section id="boundaries-from-openstreetmap" class="level3" data-number="5.2.1">
 <h3 data-number="5.2.1" class="anchored" data-anchor-id="boundaries-from-openstreetmap"><span class="header-section-number">5.2.1</span> Boundaries from OpenStreetMap</h3>
-<p><code>OSMnx</code> lets you download place boundary geometries from OpenStreetMap, project them, and plot them. For a more in-depth demonstration of querying by place, see <a href="03-graph-place-queries.ipynb">this notebook</a>.</p>
+<p><code>OSMnx</code> lets you download place boundary geometries from OpenStreetMap, project them, and plot them. For a more in-depth demonstration of querying by place, see <a href="https://github.com/gboeing/osmnx-examples/blob/main/notebooks/03-graph-place-queries.ipynb">this notebook</a>.</p>
 <div class="alert alert-info" style="font-size:120%">
 <p><strong>Important</strong>: <br></p>
 <p>Data downloaded from OSM are always in the WGS crs. You need to convert it for any type of spatial operation or computation to the appropriate coordinate reference system.</p>
@@ -394,7 +393,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="download-and-model-street-networks" class="level3" data-number="5.2.2">
 <h3 data-number="5.2.2" class="anchored" data-anchor-id="download-and-model-street-networks"><span class="header-section-number">5.2.2</span> Download and model Street Networks</h3>
-<p>The <a href="https://osmnx.readthedocs.io/en/stable/osmnx.html#module-osmnx.graph"><code>osmnx.graph</code>module</a> downloads data to construct a routable road network graph, based on an user-defined area of interest. This area of interest can be specified, for instance, using a place name, a bounding box, or a polygon. In the place name query, OSMnx uses the Nominatim Geocoding API. This means that place names should exist in the OpenStreetMap database (run a test search at <a href="https://www.openstreetmap.org/">openstreetmap.org</a> or <a href="https://nominatim.openstreetmap.org/ui/search.html">nominatim.openstreetmap.org</a>). <code>OSMnx</code>, amongst its several functionalities, lets you analyse, plot, and export the network in different file formats. The downloaded street networks are by default <strong>directed</strong> and preserve one-way directionality. For a more in-depth demonstration of creating street networks, see <a href="03-graph-place-queries.ipynb">this notebook</a>.</p>
+<p>The <a href="https://osmnx.readthedocs.io/en/stable/osmnx.html#module-osmnx.graph"><code>osmnx.graph</code>module</a> downloads data to construct a routable road network graph, based on an user-defined area of interest. This area of interest can be specified, for instance, using a place name, a bounding box, or a polygon. In the place name query, OSMnx uses the Nominatim Geocoding API. This means that place names should exist in the OpenStreetMap database (run a test search at <a href="https://www.openstreetmap.org/">openstreetmap.org</a> or <a href="https://nominatim.openstreetmap.org/ui/search.html">nominatim.openstreetmap.org</a>). <code>OSMnx</code>, amongst its several functionalities, lets you analyse, plot, and export the network in different file formats. The downloaded street networks are by default <strong>directed</strong> and preserve one-way directionality. For a more in-depth demonstration of creating street networks, see <a href="https://github.com/gboeing/osmnx-examples/blob/main/notebooks/03-graph-place-queries.ipynb">this notebook</a>.</p>
 <p>You can download a street network by providing OSMnx any of the following (demonstrated in the examples below): - a bounding box - a lat-lon point plus a distance - an address plus a distance - a place name or list of place names (to automatically geocode and get the boundary of) - a polygon of the desired street network’s boundaries - a .osm formatted xml file</p>
 <p>You can also specify several different network types: - <code>drive</code> - get drivable public streets (but not service roads) - <code>drive_service</code> - get drivable streets, including service roads - <code>walk</code> - get all streets and paths that pedestrians can use (this network type ignores one-way directionality) - <code>bike</code> - get all streets and paths that cyclists can use - <code>all</code> - download all non-private OSM streets and paths (this is the default network type unless you specify a different one) - <code>all_private</code> - download all OSM streets and paths, including private-access ones</p>
 <section id="method-1-passing-a-bounding-box" class="level4" data-number="5.2.2.1">
@@ -1275,7 +1274,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/gdsl-ul\.github\.io\/wma");
+      var filterRegex = new RegExp("https:\/\/gdsl-ul\.github\.io\/geovis");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
@@ -1619,11 +1618,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Advanced Geovisualisation by Gabriele Filomena, Elisabetta Pietrostefani.</p>
+<p>Advanced Geovisualisation by Gabriele Filomena, Elisabetta Pietrostefani. Content licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, code under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.dev/GDSL-UL/wma/blob/main/labs/w06_OSM.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.dev/GDSL-UL/geovis/blob/main/labs/w06_OSM.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
 </div>

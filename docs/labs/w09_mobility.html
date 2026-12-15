@@ -9,7 +9,7 @@
 <meta name="author" content="Gabriele Filomena">
 <meta name="dcterms.date" content="2026-12-15">
 
-<title>7&nbsp; GPS Traces and Animations – Advanced Geovisualisation</title>
+<title>7&nbsp; Movement: Trajectories, Flows and Simulation – Advanced Geovisualisation</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -121,7 +121,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../labs/w09_mobility.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">GPS Traces and Animations</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../labs/w09_mobility.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Movement: Trajectories, Flows and Simulation</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -138,8 +138,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div class="sidebar-title mb-0 py-0">
       <a href="../">Advanced Geovisualisation</a> 
         <div class="sidebar-tools-main">
-    <a href="https://github.com/GDSL-UL/wma" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
-    <a href="../Advanced-Geovisualisation.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+    <a href="https://github.com/GDSL-UL/geovis" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
 </div>
     </div>
       </div>
@@ -225,7 +224,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../labs/w09_mobility.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">GPS Traces and Animations</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Movement: Trajectories, Flows and Simulation</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -262,14 +261,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#simulated-vs-observed-trajectories" id="toc-simulated-vs-observed-trajectories" class="nav-link" data-scroll-target="#simulated-vs-observed-trajectories"><span class="header-section-number">7.3.3</span> Simulated vs observed trajectories</a></li>
   </ul></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.dev/GDSL-UL/wma/blob/main/labs/w09_mobility.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.dev/GDSL-UL/geovis/blob/main/labs/w09_mobility.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">GPS Traces and Animations</span></h1>
+<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Movement: Trajectories, Flows and Simulation</span></h1>
 </div>
 
 
@@ -298,8 +297,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>The <strong>Lecture slides</strong> can be found <a href="https://github.com/GDSL-UL/wma/raw/main/lectures/w09_mobility.pdf">here</a>.</p>
-<p>This <strong>lab</strong>’s notebook can be downloaded from <a href="https://github.com/GDSL-UL/wma/blob/main/labs/w09_mobility.ipynb">here</a>.</p>
+<p>The <strong>Lecture slides</strong> can be found <a href="https://github.com/GDSL-UL/geovis/raw/main/lectures/w09_mobility.pdf">here</a>.</p>
+<p>This <strong>lab</strong>’s notebook can be downloaded from <a href="https://github.com/GDSL-UL/geovis/blob/main/labs/w09_mobility.ipynb">here</a>.</p>
 <div id="cell-2" class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-15T18:17:32.894148Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-15T18:17:32.894148Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-15T18:17:34.588361Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-15T18:17:34.586732Z&quot;}" data-execution_count="1">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> warnings</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>warnings.filterwarnings(<span class="st">'ignore'</span>)</span>
@@ -3312,7 +3311,7 @@ if (window.Jupyter !== undefined) {
 <div id="cell-25" class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-15T18:17:58.322800Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-15T18:17:58.322800Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-15T18:17:58.514633Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-15T18:17:58.514129Z&quot;}" data-execution_count="12">
 <div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> folium.plugins <span class="im">import</span> TimestampedGeoJson</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<p>Download this <a href="&quot;https://github.com/GDSL-UL/wma/blob/main/data/geolife_small.gpkg&quot;">file</a> in your data folder.</p>
+<p>Download this <a href="&quot;https://github.com/GDSL-UL/geovis/blob/main/data/geolife_small.gpkg&quot;">file</a> in your data folder.</p>
 <div id="cell-27" class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-15T18:17:58.518639Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-15T18:17:58.518639Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-15T18:17:58.933699Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-15T18:17:58.932688Z&quot;}" data-execution_count="13">
 <div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>gdf <span class="op">=</span> gpd.read_file(<span class="st">'../data/geolife_small.gpkg'</span>)</span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>gdf[<span class="st">'t'</span>] <span class="op">=</span> pd.to_datetime(gdf[<span class="st">'t'</span>])</span>
@@ -3802,7 +3801,7 @@ if (window.Jupyter !== undefined) {
 <section id="other-animations-with-folium" class="level3" data-number="7.2.2">
 <h3 data-number="7.2.2" class="anchored" data-anchor-id="other-animations-with-folium"><span class="header-section-number">7.2.2</span> Other Animations with Folium</h3>
 <p>This part of the notebook has been readapted from this <a href="https://www.linkedin.com/pulse/visualizing-nyc-bike-data-interactive-animated-maps-folium-toso/">post</a>.</p>
-<p>We are going to use the data of New York’s Citi Bike-sharing service. This is publicly available and can be downloaded from <a href="https://s3.amazonaws.com/tripdata/index.html">here</a>. In this notebook, we used the data for the month of March 2024. Place it in your data folder, you can download it from <a href="https://github.com/GDSL-UL/wma/blob/main/data/NY_march_bikeData.csv">here</a>.</p>
+<p>We are going to use the data of New York’s Citi Bike-sharing service. This is publicly available and can be downloaded from <a href="https://s3.amazonaws.com/tripdata/index.html">here</a>. In this notebook, we used the data for the month of March 2024. Place it in your data folder, you can download it from <a href="https://github.com/GDSL-UL/geovis/blob/main/data/NY_march_bikeData.csv">here</a>.</p>
 <div id="cell-37" class="cell" data-execution="{&quot;iopub.execute_input&quot;:&quot;2026-12-15T18:17:59.134085Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-15T18:17:59.134085Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-15T18:17:59.256183Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-15T18:17:59.255177Z&quot;}" data-execution_count="17">
 <div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Import the file as a Pandas DataFrame</span></span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>nyc <span class="op">=</span> pd.read_csv(<span class="st">"../data/NY_march_bikeData.csv"</span>)</span>
@@ -6697,7 +6696,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/gdsl-ul\.github\.io\/wma");
+      var filterRegex = new RegExp("https:\/\/gdsl-ul\.github\.io\/geovis");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
@@ -7041,11 +7040,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Advanced Geovisualisation by Gabriele Filomena, Elisabetta Pietrostefani.</p>
+<p>Advanced Geovisualisation by Gabriele Filomena, Elisabetta Pietrostefani. Content licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, code under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.dev/GDSL-UL/wma/blob/main/labs/w09_mobility.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.dev/GDSL-UL/geovis/blob/main/labs/w09_mobility.ipynb" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
 </div>

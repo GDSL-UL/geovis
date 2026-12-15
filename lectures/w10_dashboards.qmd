@@ -5,6 +5,7 @@ author: "Elisabetta Pietrostefani"
 format: 
     revealjs:
         navigation-mode: grid
+        embed-resources: true
 align-items: center;
 ---
 

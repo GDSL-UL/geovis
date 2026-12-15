@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - lectures/w10_dashboards.html
 
 book:
   title: "Advanced Geovisualisation"
@@ -9,17 +11,16 @@ book:
 
   page-footer:
     left: |
-      Advanced Geovisualisation by Gabriele Filomena, Elisabetta Pietrostefani.
+      Advanced Geovisualisation by Gabriele Filomena, Elisabetta Pietrostefani. Content licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, code under <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>.
     right: |
       This book was built with <a href="https://quarto.org/">Quarto</a>.
   search: true
-  site-url:  https://gdsl-ul.github.io/wma
-  repo-url: https://github.com/GDSL-UL/wma
+  site-url:  https://gdsl-ul.github.io/geovis
+  repo-url: https://github.com/GDSL-UL/geovis
   repo-actions: [edit]
   sidebar:
     style: docked
     background: light
-  downloads: [pdf]
   chapters:
     - index.qmd
     - general/structure.qmd
@@ -42,8 +43,6 @@ format:
   html:
     theme: zephyr
     css: styles.css
-  pdf:
-    documentclass: scrreprt
 
 editor: visual
 
